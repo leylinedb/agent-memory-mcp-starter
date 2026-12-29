@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "leyline": {
+      "type": "http",
+      "url": "https://mcp.leylinedb.com/mcp"
+    }
+  }
+}
